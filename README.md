@@ -1,3 +1,5 @@
+
+
 # Node-Express-PostgreSQL-CRUD API
 Small solution to showcase the basics of NodeJs, ExpressJs and PostgreSQL database operations.
 This is a Rest Api solution using basic database create, read, update and delete operations (CRUD)
@@ -8,7 +10,7 @@ Download the latest NodeJs version
 
 Install expressjs
 ```bash
-$ npm install -g express
+$ npm install express
 ```
 
 Install [Bluebird](bluebird http://bluebirdjs.com/docs/features.html)
@@ -34,6 +36,3 @@ Ensure that the server/db.js file postgres database connection is updated. Below
 ```
 var connectionString = 'postgres://postgres:root@localhost:5432/tmc';
 ```
-
-
-
